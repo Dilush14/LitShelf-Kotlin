@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">LitShelf</string>
+    <string name="app_quote">Digital bookshelf, Immersive reading.</string>
+    <string name="app_welcome">Hi, Welcome</string>
+    <string name="app_user">Sara</string>
+    <string name="app_head">E-Books to Read</string>
+    <string name="app_head2">Authors</string>
+
+    //Book names
+    <string name="app_book1">Romeo and Juliet</string>
+    <string name="app_book2">A Room with a View</string>
+    <string name="app_book3">The complete works of William Shakespeare</string>
+    <string name="app_book4">Middlemarch</string>
+    <string name="app_book5">Little Women</string>
+    <string name="app_book6">Alice in the Borderland</string>
+
+    //Author names
+    <string name="app_author1">William Shakespeare</string>
+    <string name="app_author2">Charles Dickens</string>
+    <string name="app_author3">Mark Twain</string>
+    <string name="app_author4">Alexander Dumas</string>
+    <string name="app_author5">Jane Austen</string>
+    <string name="app_author6">James Chlark</string>
+
+    <string name="app_story">Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William. Romeo and Juliet has been adopted numerous times for stage, film, musical, and opera venues. During the English restoration, it was revived and heavily revised by William.</string>
+    <string name="app_line">&quot;Embark on Your Reading Journey with LitShelf!&quot;</string>
+
+    <string name="app_greet">"Dive into a world of endless stories with LitShelf—your ultimate app for reading, discovering, and organizing books. Inspired by Kindle, it offers a sleek dark theme, orange accents, and easy navigation, making every page a joy. Perfect for book lovers seeking a personalized, immersive reading experience anytime, anywhere."</string>
+
+    <string name="app_terms1">Use of App: LitShelf is for personal, non-                             commercial use. You may browse, save, and read books within the app.</string>
+    <string name="app_terms2">Content: All book content is licensed from publishers or authors. Do not reproduce or distribute without permission.</string>
+    <string name="app_terms3">Privacy: We collect minimal data (e.g., reading preferences) to enhance your experience. See our Privacy Policy for details.</string>
+
+    <string name="app_agree">Agree with your terms and conditions.</string>
+
+    <string name="app_welcomeN">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+</resources>

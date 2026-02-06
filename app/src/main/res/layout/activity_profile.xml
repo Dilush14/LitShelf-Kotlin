@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".Profile">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageView
+                android:id="@+id/imageView11"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toStartOf="@+id/linearLayout3"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/avatar_profile_icon_flat_style_female_user_profile_vector_illustration_isolated_background_women_profile_sign_business_concept_157943_38866_removebg_preview" />
+
+            <LinearLayout
+                android:id="@+id/linearLayout3"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="270dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingTop="40px"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/imageView11"
+                tools:layout_editor_absoluteY="100dp">
+
+                <TextView
+                    android:id="@+id/textView11"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/app_welcome"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="italic" />
+
+                <TextView
+                    android:id="@+id/textView13"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/app_user"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/materialToolbar2"
+            android:layout_width="match_parent"
+            android:layout_height="10px"
+            android:layout_marginTop="20px"
+            android:background="@color/white"
+            android:minHeight="?attr/actionBarSize"
+            android:theme="?attr/actionBarTheme" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="2450px"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingBottom="300px">
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="100px"
+                android:layout_marginBottom="100px"
+                android:fontFamily="casual"
+                android:text="Profile"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                android:textColor="#FF9800"
+                android:textSize="30sp"
+                android:textStyle="bold|italic" />
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                app:srcCompat="@drawable/avatar_profile_icon_flat_style_female_user_profile_vector_illustration_isolated_background_women_profile_sign_business_concept_157943_38866_removebg_preview" />
+
+            <TextView
+                android:id="@+id/textView38"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50px"
+                android:layout_marginTop="50px"
+                android:layout_marginRight="50px"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:text="Username"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/editTextText2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="50px"
+                android:layout_marginTop="10px"
+                android:layout_marginEnd="50px"
+                android:layout_weight="1"
+                android:background="@android:color/white"
+                android:clickable="true"
+                android:fontFamily="sans-serif-condensed-light"
+                android:inputType="text"
+                android:text="Sara"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/textView39"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50px"
+                android:layout_marginTop="50px"
+                android:layout_marginRight="50px"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:text="Email"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/editTextTextPassword3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="50px"
+                android:layout_marginTop="10px"
+                android:layout_marginEnd="50px"
+                android:layout_weight="1"
+                android:background="@android:color/white"
+                android:fontFamily="sans-serif-condensed-light"
+                android:inputType="textPassword"
+                android:text="sara377@gmail.com"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/textView40"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50px"
+                android:layout_marginTop="50px"
+                android:layout_marginRight="50px"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:text="Phone Number"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/editTextText3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="50px"
+                android:layout_marginTop="10px"
+                android:layout_marginEnd="50px"
+                android:layout_weight="1"
+                android:background="@android:color/white"
+                android:clickable="true"
+                android:fontFamily="sans-serif-condensed-light"
+                android:inputType="text"
+                android:text="0763333526"
+                android:textColor="#000000" />
+
+            <Button
+                android:id="@+id/button4"
+                android:layout_width="200dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="100px"
+                android:backgroundTint="#FF9800"
+                android:text="Update Profile"
+                android:textAlignment="center"
+                android:textColor="#000000"
+                android:textColorLink="#DC8D12"
+                android:textSize="20sp"
+                android:textStyle="bold|italic" />
+
+            <TextView
+                android:id="@+id/textView41"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Log Out"
+                android:textAlignment="center"
+                android:textColor="#F44336" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250px"
+            android:orientation="horizontal">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#1D1D1D">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/home"
+                        android:layout_width="5dp"
+                        android:layout_height="55dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/house_or_home_icon_on_a_white_button_png_removebg_preview" />
+
+                    <ImageView
+                        android:id="@+id/book"
+                        android:layout_width="5dp"
+                        android:layout_height="55dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/untitled_design_removebg_preview" />
+
+                    <ImageView
+                        android:id="@+id/author"
+                        android:layout_width="5dp"
+                        android:layout_height="55dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/untitled_design__1__removebg_preview" />
+
+                    <ImageView
+                        android:id="@+id/profile"
+                        android:layout_width="5dp"
+                        android:layout_height="55dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/abstract_human_figure_in_minimalist_design_for_modern_art_concepts_png_removebg_preview" />
+                </LinearLayout>
+
+            </com.google.android.material.bottomnavigation.BottomNavigationView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
